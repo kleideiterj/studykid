@@ -1,5 +1,5 @@
-# StudyBox
 
+<<<<<<< HEAD
 StudyBox ist eine selbst gestaltete Webseite mit digitalen Starterpaketen für Studierende. Sie zeigt, welche Technik für verschiedene Studienbereiche sinnvoll ist, und stellt beispielhaft dar, wie ein Online-Shop mit Paketen, Warenkorb und Bestellung aussehen könnte.
 
 ## Webseite ansehen
@@ -39,3 +39,5 @@ Das Aussehen der Seiten wird über die CSS-Dateien in `assets/css/` festgelegt. 
 ## Wichtiger Hinweis
 
 StudyBox ist ein Projekt zur Darstellung und kein funktionsfähiger Online-Shop. Warenkorb, Buttons, Anmeldung, Rabattantrag, Zahlungsarten und Bestellseiten sind reine Beispielansichten ohne Funktion. Es werden weder Nutzerkonten angelegt noch Daten gespeichert, und Zahlungen oder Bestellungen werden nicht ausgeführt. Echte Zugangsdaten, Zahlungsdaten oder persönliche Dokumente sollten daher nicht eingegeben werden.
+=======
+>>>>>>> 2a2e210462a9775c80ecef509e561e9a7236a4b7
