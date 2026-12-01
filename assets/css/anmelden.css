@@ -1,3 +1,11 @@
+:root {
+    --color-primary: #2F4156;
+    --color-secondary: #567C8D;
+    --color-blue-light: #C8D9E6;
+    --color-background: #F5EFEB;
+    --color-white: #FFFFFF;
+    --spacing: 1rem;
+}
 
 main {
     display: flex;
