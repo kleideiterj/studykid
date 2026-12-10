@@ -228,13 +228,16 @@ footer nav li {
 
 .warenkorb-layout > div:last-child,
 .warenkorb-layout > div:first-child > div {
-    position: sticky;
-    top: 20px;
     padding: 22px;
     border: var(--border-light);
     border-radius: var(--radius-md);
     background-color: var(--color-white);
     box-shadow: var(--shadow-md);
+}
+
+.warenkorb-layout > div:last-child {
+    position: sticky;
+    top: 20px;
 }
 
 .warenkorb-layout > div:first-child > div {
