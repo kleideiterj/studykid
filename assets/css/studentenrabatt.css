@@ -16,7 +16,7 @@ main {
     color: var(--color-primary);
 }
 
-main h1 {
+h1 {
     display: block;
     width: 100%;
     margin: 0 0 28px;
@@ -32,13 +32,13 @@ main h1 {
     text-align: left;
 }
 
-main h2 {
+h2 {
     margin: 28px 0 12px;
     color: var(--color-primary);
     font-size: clamp(1.4rem, 3vw, 1.8rem);
 }
 
-main h3 {
+h3 {
     margin: 24px 0 8px;
     color: var(--color-primary);
 }
@@ -49,13 +49,13 @@ main p {
     line-height: 1.6;
 }
 
-main hr {
+hr {
     margin: 28px 0;
     border: 0;
     border-top: var(--border-light);
 }
 
-main h1 + hr {
+h1 + hr {
     margin-top: 0;
 }
 
@@ -159,7 +159,7 @@ input[type="radio"]:focus-visible + label {
 }
 
 /* Buttons, Links & Fokus */
-main a {
+a {
     display: inline-flex;
     margin-top: 12px;
     border-radius: var(--radius-sm);
@@ -167,7 +167,7 @@ main a {
     text-decoration: none;
 }
 
-main button {
+button {
     min-height: 48px;
     padding: 12px 22px;
     border: 0;
@@ -180,18 +180,18 @@ main button {
     transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-main button:hover {
+button:hover {
     transform: translateY(-1px);
     background-color: var(--color-secondary);
 }
 
-main :is(a, button, input):focus-visible {
+:is(a, button, input):focus-visible {
     outline: var(--focus-ring);
     outline-offset: 3px;
 }
 
 /* Listen */
-main ul {
+ul {
     display: grid;
     gap: 12px;
     margin: 16px 0 0;
@@ -199,11 +199,19 @@ main ul {
     list-style: none;
 }
 
-main ul li {
+ul li {
     padding: 14px 16px;
     border: var(--border-light);
     border-radius: 10px;
     background-color: var(--color-white);
+}
+
+header nav li,
+footer nav li {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
 }
 
 /* Warenkorb & Bestellübersicht */
@@ -220,13 +228,16 @@ main ul li {
 
 .warenkorb-layout > div:last-child,
 .warenkorb-layout > div:first-child > div {
-    position: sticky;
-    top: 20px;
     padding: 22px;
     border: var(--border-light);
     border-radius: var(--radius-md);
     background-color: var(--color-white);
     box-shadow: var(--shadow-md);
+}
+
+.warenkorb-layout > div:last-child {
+    position: sticky;
+    top: 20px;
 }
 
 .warenkorb-layout > div:first-child > div {
