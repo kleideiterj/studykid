@@ -7,6 +7,7 @@
     --shadow-md: 0 8px 22px rgba(47, 65, 86, 0.08);
     --shadow-lg: 0 12px 32px rgba(47, 65, 86, 0.1);
     --focus-ring: 3px solid var(--color-secondary);
+    --color-green: #2e7d32;
 }
 
 /* Seitenrahmen & Überschriften */
@@ -292,7 +293,7 @@ footer nav li {
 }
 
 .preis {
-    color: var(--color-secondary);
+    color: var(--color-green);
     font-weight: 700;
 }
 
