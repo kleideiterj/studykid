@@ -1,9 +1,9 @@
 :root {
-    --holzkohle: #2F4156;
-    --columbia-blue: #C8D9E6;
-    --tuerkisblau: #567C8D;
-    --isabelline: #F5EFEB;
-    --weiss: #FFFFFF;
+    --color-primary: #2F4156;
+    --color-blue-light: #C8D9E6;
+    --color-secondary: #567C8D;
+    --color-background: #F5EFEB;
+    --color-white: #FFFFFF;
 }
 
 * {
@@ -12,14 +12,14 @@
 
 body {
     margin: 0;
-    background-color: var(--isabelline);
-    color: var(--holzkohle);
+    background-color: var(--color-background);
+    color: var(--color-primary);
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
 
 h1 {
-    color: var(--tuerkisblau);
+    color: var(--color-secondary);
 }
 
 main {
@@ -29,28 +29,28 @@ main {
 main section details {
     margin: 12px 0;
     overflow: hidden;
-    border: 1px solid var(--columbia-blue);
+    border: 1px solid var(--color-blue-light);
     border-radius: 10px;
-    background-color: var(--weiss);
+    background-color: var(--color-white);
 }
 
 main section details[open] {
-    border-color: var(--tuerkisblau);
+    border-color: var(--color-secondary);
 }
 
 main section details summary {
     padding: 16px 20px;
-    color: var(--holzkohle);
+    color: var(--color-primary);
     font-weight: 700;
     cursor: pointer;
 }
 
 main section details summary:hover {
-    background-color: var(--columbia-blue);
+    background-color: var(--color-blue-light);
 }
 
 main section details summary:focus-visible {
-    outline: 3px solid var(--tuerkisblau);
+    outline: 3px solid var(--color-secondary);
     outline-offset: -3px;
 }
 
