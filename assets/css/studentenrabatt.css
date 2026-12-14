@@ -7,7 +7,6 @@
     --shadow-md: 0 8px 22px rgba(47, 65, 86, 0.08);
     --shadow-lg: 0 12px 32px rgba(47, 65, 86, 0.1);
     --focus-ring: 3px solid var(--color-secondary);
-    --color-green: #2e7d32;
 }
 
 /* Seitenrahmen & Überschriften */
@@ -90,7 +89,7 @@ input[type="file"] {
     padding: 12px;
     border: var(--border-light);
     border-radius: var(--radius-sm);
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     color: var(--color-primary);
     font: inherit;
     cursor: pointer;
@@ -111,7 +110,7 @@ input[type="file"]::file-selector-button {
 
 input[type="file"]::file-selector-button:hover {
     transform: translateY(-1px);
-    background-color: var(--color-secondary);
+    background-color: var(--color-interactive);
 }
 
 input[type="checkbox"],
@@ -137,7 +136,7 @@ input[type="radio"] + label {
     padding: 10px 16px;
     border: var(--border-light);
     border-radius: 10px;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     cursor: pointer;
     vertical-align: middle;
 }
@@ -173,7 +172,7 @@ button {
     padding: 12px 22px;
     border: 0;
     border-radius: var(--radius-sm);
-    background-color: var(--color-primary);
+    background-color: var(--color-header);
     color: var(--color-white);
     font: inherit;
     font-weight: 700;
@@ -183,7 +182,7 @@ button {
 
 button:hover {
     transform: translateY(-1px);
-    background-color: var(--color-secondary);
+    background-color: var(--color-interactive);
 }
 
 :is(a, button, input):focus-visible {
@@ -204,7 +203,7 @@ ul li {
     padding: 14px 16px;
     border: var(--border-light);
     border-radius: 10px;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
 }
 
 header nav li,
@@ -232,7 +231,7 @@ footer nav li {
     padding: 22px;
     border: var(--border-light);
     border-radius: var(--radius-md);
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     box-shadow: var(--shadow-md);
 }
 
@@ -270,7 +269,7 @@ footer nav li {
     padding: 18px;
     border: var(--border-light);
     border-radius: var(--radius-md);
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     box-shadow: var(--shadow-sm);
 }
 
@@ -317,7 +316,7 @@ footer nav li {
     padding: 12px;
     border: 2px solid var(--color-white);
     border-radius: var(--radius-sm);
-    background: var(--color-white);
+    background: var(--color-surface);
     transition: 0.2s;
 }
 

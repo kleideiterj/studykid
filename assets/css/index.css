@@ -1,13 +1,4 @@
 
-/* Farbpalette */
-:root {
-    --color-primary: #2F4156;
-    --color-secondary: #567C8D;
-    --color-blue-light: #C8D9E6;
-    --color-background: #F5EFEB;
-    --color-white: #FFFFFF;
-}
-
 * {
     box-sizing: border-box;
 }
@@ -157,7 +148,7 @@ main > h1 + p {
 .hero .hero-cta {
     display: inline-block;
     padding: 14px 32px;
-    background-color: var(--color-primary);
+    background-color: var(--color-header);
     color: var(--color-white);
     border-radius: 10px;
     font-weight: 700;
@@ -172,7 +163,7 @@ main > h1 + p {
 
 .hero .hero-cta:hover,
 .hero .hero-cta:focus-visible {
-    background-color: var(--color-secondary);
+    background-color: var(--color-interactive);
     transform: translateY(-3px);
     box-shadow: 0 16px 28px rgba(47, 65, 86, 0.24);
 }
@@ -194,7 +185,7 @@ main > h1 + p {
     overflow: hidden;
     border: 1px solid var(--color-blue-light);
     border-radius: 16px;
-    background: var(--color-white);
+    background: var(--color-surface);
     box-shadow: 0 12px 30px rgba(47, 65, 86, 0.1);
 }
 
@@ -216,7 +207,7 @@ main > h1 + p {
     padding: 12px 16px;
     border-radius: 999px;
     border: 1px solid var(--color-blue-light);
-    background: var(--color-white);
+    background: var(--color-surface);
     box-shadow: 0 6px 18px rgba(47, 65, 86, 0.12);
     color: var(--color-primary);
     font-size: 0.9rem;
@@ -228,7 +219,7 @@ main > h1 + p {
     height: 9px;
     flex: 0 0 9px;
     border-radius: 50%;
-    background: var(--color-secondary);
+    background: var(--color-interactive);
 }
 
 /* Products Section */
@@ -267,7 +258,7 @@ main > h1 + p {
     overflow: hidden;
     border: 1px solid var(--color-blue-light);
     border-radius: 14px;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -340,7 +331,7 @@ main > h1 + p {
     padding: clamp(24px, 4vw, 40px);
     border: 1px solid var(--color-blue-light);
     border-radius: 20px;
-    background: var(--color-white);
+    background: var(--color-surface);
     box-shadow: 0 14px 36px rgba(47, 65, 86, 0.08);
 }
 
@@ -370,7 +361,7 @@ main > h1 + p {
     padding: 20px 18px;
     border: 1px solid var(--color-blue-light);
     border-radius: 16px;
-    background: rgba(255, 255, 255, 0.88);
+    background: var(--color-surface);
     box-shadow: 0 6px 18px rgba(47, 65, 86, 0.06);
     counter-increment: step-number;
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
@@ -451,7 +442,7 @@ main > h1 + p {
     border: 1px solid var(--color-blue-light);
     border-top: 4px solid var(--color-secondary);
     border-radius: 14px;
-    background: var(--color-white);
+    background: var(--color-surface);
     box-shadow: 0 8px 22px rgba(47, 65, 86, 0.08);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -499,7 +490,7 @@ main > h1 + p {
     display: inline-block;
     padding: 12px 20px;
     border-radius: 10px;
-    background: var(--color-primary);
+    background: var(--color-header);
     color: var(--color-white);
     font-weight: 700;
     text-decoration: none;
@@ -508,7 +499,7 @@ main > h1 + p {
 
 .info-cta a:hover,
 .info-cta a:focus-visible {
-    background: var(--color-secondary);
+    background: var(--color-interactive);
 }
 
 .info-cta a:focus-visible {
@@ -522,7 +513,7 @@ main > h1 + p {
     border: 1px solid var(--color-blue-light);
     border-left: 6px solid var(--color-secondary);
     border-radius: 16px;
-    background: var(--color-white);
+    background: var(--color-surface);
     box-shadow: 0 12px 30px rgba(47, 65, 86, 0.1);
     color: var(--color-primary);
 }
@@ -554,7 +545,7 @@ main > h1 + p {
 
 /* Content & Tables */
 .content-section {
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 4px 16px rgba(47, 65, 86, 0.08);
@@ -568,13 +559,13 @@ main > h1 + p {
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     border-radius: 10px;
     overflow: hidden;
 }
 
 thead {
-    background-color: var(--color-primary);
+    background-color: var(--color-header);
     color: var(--color-white);
 }
 
